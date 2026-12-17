@@ -3,7 +3,7 @@
 Estimates the average treatment effect of a preventive program and translates health value into investor return, with uplift-modeling notes for production.
 
 ## Overview
-This repository is **Project 14** in an AI-for-Health/Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
+This is another project within my AI for Health Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
 
 ## Getting started
 ```bash
